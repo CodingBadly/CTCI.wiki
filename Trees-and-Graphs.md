@@ -42,8 +42,10 @@
 		}
 	}
 
+여기서 주의할 점은 루트 노드에서 트리가 발란스인 것으로 확인되더라도 내려가면서 각 노드에서 다시 한번 확인해 줘야 한다는 점이다. 이것은 아래 그림에서 처럼 노드1에서는 발란스드 트리로 확인되더라도 실제로 노드3에서 보면 발란스트 트리가 아니기 때문이다.
 
+<img src=https://github.com/CodingBadly/CTCI/blob/master/4%20Trees%20and%20Graphs/GetHeight.jpg height=200>
 
-
+TODO: 더 빠른 방법은???
      
 
