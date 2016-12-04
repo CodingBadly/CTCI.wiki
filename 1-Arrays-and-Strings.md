@@ -1,4 +1,3 @@
-# 1 Arrays and Strings
 
 [[HashTable]]
 
