@@ -52,3 +52,7 @@ TODO: 더 빠른 방법은???
 #### 2. Given a directed graph, design an algorithm to find out whether there isa route between two nodes.
 
 #### 3. Given a sorted (increasing order) array with unique integer elements, write an algorithm to create a binary search tree with minimal height
+
+12/15
+
+#### 4. Given a binary tree, design an algorithm which creates a linked list of all the nodes at each depth (e.g., if you have a tree with depth D, you'll have D linked lists).
