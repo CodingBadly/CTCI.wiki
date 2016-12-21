@@ -11,3 +11,5 @@
 (2) M을 i만큼 레프트 시프트 한 후 i부터 j까지 N과 OR하는 것
 
 ##### 2. Given a (decimal - e.g. 3.72) number that is passed in as a string, print the binary representation. If the number can not be represented accurately in binary, print “ERROR"
+
+#### 3. Given an integer, print the next smallest and next largest number that have the same number of 1 bits in their binary representation.
